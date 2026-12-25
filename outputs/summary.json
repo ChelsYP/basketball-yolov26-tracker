@@ -1,9 +1,12 @@
 {
-  "frames": 1215,
-  "score": 4,
-  "makes": 2,
-  "attempts": 2,
-  "scene_cuts_reset": 0,
-  "peak_speed_px_s": 5229.0,
-  "smooth_arc": true
+  "frames": 1800,
+  "score": 0,
+  "makes": 0,
+  "attempts": 0,
+  "catch_timeout_misses": 0,
+  "catch_timeout_s": 1.4,
+  "scene_cuts_reset": 1,
+  "peak_speed_px_s": 5057.8,
+  "smooth_arc": true,
+  "hoop_locked": true
 }
