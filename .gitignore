@@ -1,0 +1,13 @@
+﻿__pycache__/
+*.py[cod]
+.venv/
+*.pt
+*.engine
+*.onnx
+*.avi
+*.mov
+*.mp4
+runs/
+kaggle_working/
+.DS_Store
+Thumbs.db
