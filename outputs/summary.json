@@ -1,12 +1,17 @@
 {
   "frames": 1800,
+  "raw_ball": 1527,
+  "accepted_ball": 1206,
+  "rim_none": 0,
+  "ball_none": 594,
+  "near_rim": 1,
+  "rim_box": [
+    1640.6304242033107,
+    295.1069746061943,
+    1691.9899071334048,
+    366.2200062464907
+  ],
   "score": 0,
   "makes": 0,
-  "attempts": 0,
-  "catch_timeout_misses": 0,
-  "catch_timeout_s": 1.4,
-  "scene_cuts_reset": 1,
-  "peak_speed_px_s": 5057.8,
-  "smooth_arc": true,
-  "hoop_locked": true
+  "attempts": 0
 }
